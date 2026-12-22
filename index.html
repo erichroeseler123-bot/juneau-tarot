@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gastineau Tarot — Juneau, Alaska | Live at Sacred Grounds & Phone Readings</title>
+  <meta
+    name="description"
+    content="Grounded, intuitive tarot readings in Juneau, Alaska. Book live readings at Sacred Grounds Café or private phone readings for locals, travelers, and seasonal legislature members."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="aurora-veil" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       HEADER / NAVIGATION
+       ======================================================================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-mark">
+        <span class="brand-crest">
+          <img src="./assets/raven-emblem.jpg" alt="Juneau raven and aurora tarot emblem" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-title" data-brand-name>Gastineau Tarot</span>
+          <span class="brand-sub">Juneau · Alaska</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#community">Who Visits</a></li>
+          <li><a href="#about">The Reader</a></li>
+          <li><a href="#readings">Readings</a></li>
+          <li><a href="#daily-card">Pull a Card</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="reader-pill" id="openReaderBtn" aria-label="Open Reader Schedule View">
+          <span>Reader View</span>
+          <span class="count-badge" id="upcomingCountBadge">0</span>
+        </button>
+        <a href="#book" class="btn btn-primary btn-sm">Book a Reading</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ======================================================================
+         HERO
+         ====================================================================== -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="./assets/hero-fjord.jpg" alt="" />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow">Juneau, Alaska · Sacred Grounds Café &amp; By Phone</span>
+          <h1>Grounded Tarot Under the <em>Northern Sky</em></h1>
+          <p class="lead">
+            Intuitive, honest card readings anchored in the stillness of Southeast Alaska—whether
+            you live beneath Mount Roberts, stepped off the gangway on Franklin Street, or are in
+            town for the legislative session.
+          </p>
+
+          <blockquote class="hero-quote" data-hero-quote>
+            “Alaska is known for its energy, and this reader thrives in its environment.”
+          </blockquote>
+
+          <div class="hero-actions">
+            <a href="#book" class="btn btn-primary">Book an Appointment</a>
+            <a href="#daily-card" class="btn btn-secondary">Pull an Alaskan Card</a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <span class="hero-meta-item">
+              <span class="meta-dot"></span>
+              Live at Sacred Grounds Café (Juneau)
+            </span>
+            <span class="hero-meta-item">
+              <span class="meta-dot"></span>
+              Private Phone Readings · Alaska Time
+            </span>
+            <span class="hero-meta-item">
+              <span class="meta-dot"></span>
+              Confidential &amp; Welcoming
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         WHO VISITS HERE (LOCALS, TOURISTS, SEASONAL LEGISLATURE)
+         ====================================================================== -->
+    <section class="section" id="community">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Made for Juneau’s Rhythm</span>
+          <h2>Three Currents, One Table</h2>
+          <p class="lead">
+            Juneau shifts with the tide and the calendar—quiet winters, electric legislative
+            months, and bright summer docks. Readings here meet you right where you are.
+          </p>
+        </div>
+
+        <div class="audience-grid">
+          <article class="audience-card">
+            <div class="audience-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M12 3L4 19h16L12 3z" />
+                <path d="M8.5 14.5L12 10l3.5 4.5" />
+              </svg>
+            </div>
+            <span class="audience-tag">Year-Round Juneauites</span>
+            <h3>For Locals</h3>
+            <p>
+              Living at the edge of the icefield teaches you to read weather and seasons closely.
+              Sit down over coffee at Sacred Grounds or hop on a phone call for steady insight
+              through dark winters, life crossroads, and bright solstice pivots.
+            </p>
+            <div class="audience-tip">
+              <strong>Favorite pick:</strong> 45-min Full Alaskan Spread at Willoughby Ave or by phone.
+            </div>
+          </article>
+
+          <article class="audience-card">
+            <div class="audience-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 3v3M12 18v3M3 12h3M18 12h3" />
+                <polygon points="10,14 12,8 14,14 12,12.5" fill="currentColor" />
+              </svg>
+            </div>
+            <span class="audience-tag">Cruise Guests &amp; Travelers</span>
+            <h3>For Visitors to Juneau</h3>
+            <p>
+              Take home something deeper than a souvenir. Between glacier excursions and walking
+              South Franklin Street, pause for an unhurried reading infused with Southeast Alaska’s
+              clarity—easy to fit cleanly before your all-aboard time.
+            </p>
+            <div class="audience-tip">
+              <strong>Favorite pick:</strong> 20-min Quick Pull at Franklin St (summer) or phone call.
+            </div>
+          </article>
+
+          <article class="audience-card">
+            <div class="audience-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M3 20h18M5 20V10l7-5 7 5v10" />
+                <path d="M9 20v-6h6v6" />
+              </svg>
+            </div>
+            <span class="audience-tag">January – May Session</span>
+            <h3>For the Legislature</h3>
+            <p>
+              Session months move fast, and clear perspective is rare. Just blocks from the Capitol
+              at Sacred Grounds on Willoughby—or by private evening phone call—step away from the
+              noise for discreet, grounded reflection.
+            </p>
+            <div class="audience-tip">
+              <strong>Favorite pick:</strong> 60-min Session Forecast or confidential evening phone call.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider-line" />
+
+    <!-- ======================================================================
+         ABOUT THE READER & SACRED GROUNDS SEASONAL LOCATIONS
+         ====================================================================== -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="emblem-frame">
+          <img
+            src="./assets/raven-emblem.jpg"
+            alt="Gold-foil tarot illustration of a Pacific Northwest raven over a glowing glacier valley and aurora"
+          />
+          <div class="emblem-caption">
+            <span>58.3019° N, 134.4197° W</span>
+            <span>Gastineau Channel · Tongass</span>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <span class="eyebrow">Meet Your Reader</span>
+          <h2>Warm, Clear &amp; Rooted in Southeast Alaska</h2>
+
+          <div class="editable-note">
+            ✦ Placeholder bio &amp; name — update in <code>config.js</code> anytime
+          </div>
+
+          <p>
+            Welcome—I’m <strong data-reader-name>Your Friend’s Name</strong>. Reading tarot in
+            Juneau is different from anywhere else. Between the glacial air, the tide lines of
+            Gastineau Channel, and the sheer quiet of the rainforest, the energy here sharpens
+            intuition and strips away what doesn’t matter.
+          </p>
+          <p>
+            My style is warm, grounded, and practical—never theatrical or fear-based. Whether we
+            sit across a wooden table at Sacred Grounds with steaming cups in hand, or connect over
+            the phone from miles away, my goal is for you to leave feeling steadier, clearer, and
+            more trusting of your own compass.
+          </p>
+
+          <div class="sacred-locations" id="sacredLocationsGrid">
+            <!-- Populated from config.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider-line" />
+
+    <!-- ======================================================================
+         READING OPTIONS (3 EDITABLE TIERS)
+         ====================================================================== -->
+    <section class="section" id="readings">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Sessions &amp; Offerings</span>
+          <h2>Choose Your Reading</h2>
+          <p class="lead">
+            Every tier is available either in person at Sacred Grounds Café or as a private phone
+            reading. Sample prices below can be updated in seconds.
+          </p>
+        </div>
+
+        <div class="tiers-grid" id="tiersGrid">
+          <!-- Populated from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider-line" />
+
+    <!-- ======================================================================
+         INTERACTIVE ALASKAN CARD PULL
+         ====================================================================== -->
+    <section class="section deck-section" id="daily-card">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">A Moment of Stillness</span>
+          <h2>Pull a Card from the Alaskan Deck</h2>
+          <p class="lead">
+            Take a slow breath, hold a question lightly in mind, and choose one of the three cards
+            below for a quick reflection inspired by Juneau’s landscape.
+          </p>
+        </div>
+
+        <div class="deck-stage">
+          <div class="card-fan" id="cardFan" role="group" aria-label="Three face-down Alaskan tarot cards">
+            <!-- Rendered by app.js -->
+          </div>
+
+          <div class="deck-reading-panel" id="deckReadingPanel" aria-live="polite">
+            <span class="eyebrow" id="drawnCardSub">Waiting for your draw</span>
+            <h3 id="drawnCardTitle">Choose a card to begin</h3>
+            <div class="keywords" id="drawnCardKeywords"></div>
+            <p class="lead" id="drawnCardMessage">
+              Each card pairs traditional Major Arcana wisdom with the natural rhythms of
+              Southeast Alaska—from the Raven’s quick wit to the slow power of Mendenhall Ice.
+            </p>
+            <div class="deck-reading-actions">
+              <button type="button" class="btn btn-secondary btn-sm" id="shuffleDeckBtn">
+                Shuffle Fresh Spread
+              </button>
+              <button type="button" class="btn btn-primary btn-sm" id="bookFromCardBtn" hidden>
+                Explore This in a Full Reading →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider-line" />
+
+    <!-- ======================================================================
+         ON-PAGE APPOINTMENT TAKER
+         ====================================================================== -->
+    <section class="section" id="book">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Reserve Your Time</span>
+          <h2>Book Your Reading</h2>
+          <p class="lead">
+            Pick live coffeehouse seating at Sacred Grounds or a private phone reading, select a
+            date and time in Alaska Time, and receive an instant confirmation &amp; calendar invite.
+          </p>
+        </div>
+
+        <div class="booking-shell">
+          <!-- LEFT COLUMN: INTERACTIVE BOOKING WORKFLOW -->
+          <div class="booking-card" id="bookingWorkflowCard">
+            <form id="bookingForm" novalidate>
+              <!-- Step 1 -->
+              <div class="booking-step">
+                <div class="step-heading">
+                  <span class="step-num">1</span>
+                  <h3>Where would you like to meet?</h3>
+                </div>
+                <div class="format-options" id="formatOptions" role="radiogroup" aria-label="Reading format">
+                  <!-- Populated by app.js -->
+                </div>
+              </div>
+
+              <!-- Step 2 -->
+              <div class="booking-step">
+                <div class="step-heading">
+                  <span class="step-num">2</span>
+                  <h3>Choose your session length</h3>
+                </div>
+                <div class="tier-selector" id="tierSelector" role="radiogroup" aria-label="Reading tier">
+                  <!-- Populated by app.js -->
+                </div>
+              </div>
+
+              <!-- Step 3 -->
+              <div class="booking-step">
+                <div class="step-heading">
+                  <span class="step-num">3</span>
+                  <h3>Pick a date &amp; time <span class="tz-tag" data-tz-label>(Alaska Time)</span></h3>
+                </div>
+
+                <div class="schedule-grid">
+                  <div class="calendar-box">
+                    <div class="calendar-header">
+                      <button type="button" class="cal-nav-btn" id="prevMonthBtn" aria-label="Previous month">‹</button>
+                      <span class="calendar-month" id="calendarMonthLabel">Month Year</span>
+                      <button type="button" class="cal-nav-btn" id="nextMonthBtn" aria-label="Next month">›</button>
+                    </div>
+                    <div class="cal-weekdays" aria-hidden="true">
+                      <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+                    </div>
+                    <div class="cal-days" id="calendarDays" role="grid" aria-label="Available dates"></div>
+                    <p class="cal-legend" id="calendarLegend">
+                      Available days match Sacred Grounds hours or daily phone availability.
+                    </p>
+                  </div>
+
+                  <div class="slots-box">
+                    <div class="slots-header">
+                      <span class="slots-date-label" id="selectedDateHeading">Select a date</span>
+                      <span class="tz-tag">AK Time</span>
+                    </div>
+                    <div class="slots-list" id="timeSlotsList"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 4 -->
+              <div class="booking-step">
+                <div class="step-heading">
+                  <span class="step-num">4</span>
+                  <h3>Your details</h3>
+                </div>
+
+                <div class="form-grid">
+                  <div class="field full">
+                    <label>Who are you booking as? (Optional — helps tailor your session)</label>
+                    <div class="visitor-pills" id="visitorPills">
+                      <button type="button" class="visitor-pill is-active" data-role="Juneau Local">Juneau Local</button>
+                      <button type="button" class="visitor-pill" data-role="Visiting / Cruise Guest">Visiting / Cruise Guest</button>
+                      <button type="button" class="visitor-pill" data-role="Legislative Session">Legislative Session</button>
+                      <button type="button" class="visitor-pill" data-role="Calling from Afar">Calling from Afar</button>
+                    </div>
+                    <div class="context-note" id="visitorContextNote">
+                      Local to Juneau — welcome! Coffeehouse or phone sessions both work wonderfully.
+                    </div>
+                  </div>
+
+                  <div class="field">
+                    <label for="guestName">Full Name *</label>
+                    <input id="guestName" name="guestName" type="text" required placeholder="e.g., Clara Jensen" autocomplete="name" />
+                  </div>
+
+                  <div class="field">
+                    <label for="guestPhone">Phone Number *</label>
+                    <input id="guestPhone" name="guestPhone" type="tel" required placeholder="(907) 555-0142" autocomplete="tel" />
+                  </div>
+
+                  <div class="field">
+                    <label for="guestEmail">Email Address *</label>
+                    <input id="guestEmail" name="guestEmail" type="email" required placeholder="you@example.com" autocomplete="email" />
+                  </div>
+
+                  <div class="field" id="extraContextField">
+                    <label for="guestExtra" id="guestExtraLabel">Neighborhood or Preferred Contact</label>
+                    <input id="guestExtra" name="guestExtra" type="text" placeholder="e.g., Downtown, Douglas, or text preferred" />
+                  </div>
+
+                  <div class="field full">
+                    <label for="guestIntention">Questions or Intention for the Cards (Optional)</label>
+                    <textarea
+                      id="guestIntention"
+                      name="guestIntention"
+                      placeholder="Share anything you’d like to focus on—or leave blank and we’ll see what comes through."
+                    ></textarea>
+                  </div>
+                </div>
+
+                <div class="form-error" id="bookingError" hidden role="alert"></div>
+
+                <div class="booking-submit-row">
+                  <span class="booking-disclaimer">
+                    No online payment required to reserve—pay in person or at confirmation. All
+                    readings are strictly confidential.
+                  </span>
+                  <button type="submit" class="btn btn-primary" id="confirmBookingBtn">
+                    Confirm Appointment
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Confirmation View (shown after booking) -->
+            <div class="confirmation-panel" id="confirmationPanel" hidden aria-live="polite">
+              <div class="confirm-check" aria-hidden="true">✓</div>
+              <span class="confirm-ref" id="confirmRefCode">REF: JNU-0000</span>
+              <h2>Your Reading Is Reserved</h2>
+              <p class="lead" id="confirmIntroText">
+                Your appointment has been saved on the schedule. Download the calendar invite below
+                so you have the Alaska Time and meeting details handy.
+              </p>
+
+              <div class="confirm-details" id="confirmDetailsGrid"></div>
+
+              <div class="summary-instructions" id="confirmMeetingBox"></div>
+
+              <div class="confirm-actions">
+                <button type="button" class="btn btn-primary" id="downloadIcsBtn">
+                  Download Calendar Invite (.ics)
+                </button>
+                <button type="button" class="btn btn-secondary" id="copySummaryBtn">
+                  Copy Confirmation Details
+                </button>
+                <button type="button" class="btn btn-ghost" id="bookAnotherBtn">
+                  Book Another Reading
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: LIVE BOOKING SUMMARY -->
+          <aside class="summary-card" aria-label="Booking summary">
+            <h3 class="summary-title">Your Session Summary</h3>
+            <p class="summary-sub">Updates live as you select your options.</p>
+
+            <div class="summary-rows">
+              <div class="summary-row">
+                <span>Format</span>
+                <strong id="sumFormat">—</strong>
+              </div>
+              <div class="summary-row">
+                <span>Reading</span>
+                <strong id="sumTier">—</strong>
+              </div>
+              <div class="summary-row">
+                <span>Date</span>
+                <strong id="sumDate">Choose a date</strong>
+              </div>
+              <div class="summary-row">
+                <span>Time</span>
+                <strong id="sumTime">Choose a slot</strong>
+              </div>
+              <div class="summary-row">
+                <span>Guest Type</span>
+                <strong id="sumVisitor">Juneau Local</strong>
+              </div>
+            </div>
+
+            <div class="summary-total">
+              <span>Sample Rate</span>
+              <strong id="sumPrice">$85</strong>
+            </div>
+
+            <div class="summary-instructions" id="sumLocationNote">
+              <strong>Where we’ll meet</strong>
+              <span>—</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider-line" />
+
+    <!-- ======================================================================
+         FAQ
+         ====================================================================== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Good to Know</span>
+          <h2>Common Questions</h2>
+        </div>
+
+        <div class="faq-grid">
+          <details class="faq-item" open>
+            <summary>How do I find you at Sacred Grounds Café?</summary>
+            <p>
+              In winter and during legislative session, live readings take place at Sacred Grounds
+              in the Andrew Hope Building (320 W Willoughby Ave). In summer cruise season, downtown
+              sessions are held at Aan Hít (219 S Franklin St). Grab a coffee if you’d like and look
+              for the spruce-green cloth and brass card box.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are readings confidential for Capitol staff &amp; legislators?</summary>
+            <p>
+              Completely. What is spoken at the table or on the phone stays strictly private. If you
+              prefer total discretion during session, evening phone readings are available seven
+              days a week.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>I’m visiting Juneau on a cruise ship—will I make all-aboard?</summary>
+            <p>
+              Yes! Include your ship name and all-aboard time when booking. The Franklin Street
+              Sacred Grounds spot is just a short walk from the docks, and the 20-minute Quick Pull
+              fits easily between excursions.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What happens during a phone reading?</summary>
+            <p>
+              Your reader calls you directly at your booked Alaska Time. She shuffles and draws the
+              cards live while talking through every pull—and can text you a clear photo of your
+              spread as soon as you hang up.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4 data-brand-name>Gastineau Tarot</h4>
+          <p>
+            Grounded, intuitive tarot in Juneau, Alaska—live at Sacred Grounds Café and by private
+            phone call across Alaska Time.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sacred Grounds Locations</h4>
+          <ul>
+            <li><strong>Winter / Capitol:</strong> 320 W Willoughby Ave (Mon–Fri)</li>
+            <li><strong>Summer / Docks:</strong> 219 S Franklin St (Wed–Sun, Seasonal)</li>
+            <li><strong>Phone Readings:</strong> Daily in Alaska Time</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact &amp; Reader Tools</h4>
+          <ul>
+            <li>Phone: <span data-contact-phone>(907) 555-0194</span></li>
+            <li>Email: <span data-contact-email>hello@gastineautarot.example</span></li>
+            <li>
+              <button type="button" class="btn btn-ghost btn-sm" id="footerReaderBtn" style="margin-top: 0.5rem;">
+                Open Reader Schedule View
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="footerYear">2026</span> <span data-brand-name>Gastineau Tarot</span> · Juneau, Alaska</span>
+        <span>For insight, reflection &amp; personal guidance.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       BUILT-IN READER SCHEDULE DASHBOARD (SLIDE-OVER DRAWER)
+       ======================================================================== -->
+  <div class="drawer-backdrop" id="readerDrawerBackdrop" aria-hidden="true">
+    <aside class="reader-drawer" role="dialog" aria-modal="true" aria-labelledby="readerDrawerTitle">
+      <div class="drawer-head">
+        <div>
+          <span class="eyebrow">Reader Schedule View</span>
+          <h2 id="readerDrawerTitle">Upcoming Appointments</h2>
+        </div>
+        <button type="button" class="btn btn-ghost btn-sm" id="closeReaderBtn" aria-label="Close Reader View">
+          Close ✕
+        </button>
+      </div>
+
+      <div class="drawer-body">
+        <div class="stats-strip" id="readerStats"></div>
+
+        <div class="drawer-toolbar">
+          <div class="filter-tabs" id="readerFilterTabs">
+            <button type="button" class="filter-tab is-active" data-filter="all">All</button>
+            <button type="button" class="filter-tab" data-filter="in-person">Sacred Grounds</button>
+            <button type="button" class="filter-tab" data-filter="phone">Phone</button>
+            <button type="button" class="filter-tab" data-filter="confirmed">Confirmed</button>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" id="exportCsvBtn">
+            Export CSV
+          </button>
+        </div>
+
+        <div class="appt-list" id="readerApptList"></div>
+
+        <div class="drawer-tip">
+          <strong>Local Preview Storage:</strong> Appointments booked on this page are saved in your
+          browser so you can test the full calendar &amp; slot locking right away. When your friend
+          launches online, add a webhook URL in <code>config.js</code> (e.g., Formspree, Make, or
+          Zapier) or connect a lightweight backend so new bookings text or email her automatically.
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
